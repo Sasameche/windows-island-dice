@@ -17,9 +17,8 @@
         "en": "An ivory 3D die, a short bounce, and your last three rolls. French interface.",
         "fr": "Un dé 3D ivoire, un rebond discret et les trois derniers lancers."
       },
-      "icon": "plugins/ivory-dice/icon.svg",
       "permissions": [],
-      "package": "packages/ivory-dice-0.1.0.zip",
+      "package": "https://github.com/Sasameche/windows-island-dice/releases/download/v0.1.0/ivory-dice-0.1.0.zip",
       "sha256": "06c62f747aae97fdc4ca1dfc37b3532a229d8d0ac2ead286076833c95d8ceb72"
     }
   ]
